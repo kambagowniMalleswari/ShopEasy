@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details - ShopEasy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="shopping.png" />
+
+</head>
+<body>
+  <header class="top-header">
+    <div class="header-left">
+      <h1 class="site-title">
+        <a href="index.html">ShopEasy</a>
+      </h1>
+    </div>
+
+    <div class="header-center">
+      <input type="text" placeholder="Search for Products, Brands and More" />
+    </div>
+
+    <div class="header-right">
+      <a href="index.html">Home</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="productDetails"></div>
+
+    <section class="related-section">
+      <h2 class="section-title">Related Products</h2>
+      <div id="relatedProducts" class="product-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden">
+    <span id="toastMessage"></span>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>

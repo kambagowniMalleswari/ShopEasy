@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEasy - Home</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="shopping.png" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="top-header">
+    <div class="header-left">
+      <h1 class="site-title">
+        <a href="index.html">ShopEasy</a>
+      </h1>
+    </div>
+
+    <div class="header-center">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search for Products, Brands and More"
+      />
+    </div>
+
+    <div class="header-right">
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <!-- Categories -->
+  <nav class="category-nav">
+    <button class="category-btn active" data-category="all">⭐ <span>For You</span></button>
+    <button class="category-btn" data-category="Fashion">👗 <span>Fashion</span></button>
+    <button class="category-btn" data-category="Electronics">💻 <span>Electronics</span></button>
+    <button class="category-btn" data-category="Mobiles">📱 <span>Mobiles</span></button>
+    <button class="category-btn" data-category="Beauty">💄 <span>Beauty</span></button>
+    <button class="category-btn" data-category="Home">🏠 <span>Home</span></button>
+    <button class="category-btn" data-category="Appliances">📺 <span>Appliances</span></button>
+    <button class="category-btn" data-category="Toys">🧸 <span>Toys</span></button>
+    <button class="category-btn" data-category="Sports">🏀 <span>Sports</span></button>
+    <button class="category-btn" data-category="Books">📚 <span>Books</span></button>
+    <button class="category-btn" data-category="Furniture">🛋️ <span>Furniture</span></button>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <div class="hero-content">
+      <div>
+        <p class="hero-subtitle">🛍️ Big Shopping Days</p>
+        <h2>Trending Products For Your Daily Life</h2>
+        <p class="hero-text">
+          Discover fashion, electronics, mobiles, beauty, home essentials and more with amazing offers.
+        </p>
+      </div>
+      <button class="hero-btn" onclick="scrollToProducts()">Shop Now</button>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <main class="container" id="productsSection">
+    <div class="section-top">
+      <h2 class="section-title" id="sectionTitle">Suggested For You</h2>
+    </div>
+    <div id="productContainer" class="product-grid"></div>
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden">
+    <span id="toastMessage"></span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3>ShopEasy</h3>
+        <p>
+          ShopEasy is your trusted online shopping platform for trending fashion,
+          gadgets, beauty, home essentials and more.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Support</h3>
+        <a href="contact.html">Help Center</a>
+        <a href="contact.html">Customer Support</a>
+        <a href="terms.html">Policies</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ShopEasy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+</html>
